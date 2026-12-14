@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+h1{
+
+    border: 1px solid red;
+}
+
+.hex-col{
+    color:#ff0000;
+    background-color: #00ff00;
+    border: 5px solid #0000ff;
+}
+
+.rgb-col{
+    color: rgb(45,9,227);
+}
+.rgba-col{
+    background-color: rgb(252,219,0,1);
+}
+#container{
+    border: 1px solid red;
+    height:400px;
+    background-color: aquamarine;
+    background-image: url("./bgImage.png");
+     background-repeat: no-repeat; 
+     background-repeat:repeat-x; 
+     background-repeat: repeat-y; 
+      /* background-repeat: repeat; */
+    /* background-size: contain;
+    background-position: top;
+    background-position: bottom;
+    background-position: left;
+    background-position: right; */
+    background-position: center;
+    background-position: cover;
+    overflow: auto;
+    /* background-attachment: local; */
+    background-attachment: scroll;
+}
+#gradient-col{
+    height: 400px;
+    background:linear-gradient(to right,pink,purple,lavender,lightgreen,lightpink,maroon);
+    background:linear-gradient(60deg,pink,purple,lavender,lightgreen,lightpink,maroon);
+}
+#gradient-cercle{
+    height: 400px;
+    background:radial-gradient(maroon, pink, green, blue);
+}
+#gradient-conic{
+    height: 400px;
+    background: conic-gradient(pink, blue, lightyellow);
+}
+.font-text-line p{
+    background-color: blueviolet;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    font-style: italic;
+    font-weight: bold;
+}
+.font-text-line > p:nth-child(3) {
+    /* text-align: left;
+    text-align: right; */
+    text-align: center;
+    line-height: 100px;
+    letter-spacing: 20px;
+}
